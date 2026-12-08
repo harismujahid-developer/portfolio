@@ -1,0 +1,711 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Haris Mujahid — Associate Junior Developer | Applied AI &amp; Backend Engineering</title>
+  <meta
+    name="description"
+    content="Portfolio of Haris Mujahid — BSCS Final Year student at The University of Lahore bridging full-stack backend engineering (PHP, PostgreSQL, MySQL, C++) with applied AI/ML systems (RAG, FAISS, TensorFlow)."
+  />
+  <meta name="theme-color" content="#0B1120" />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Haris Mujahid — Applied AI &amp; Backend Engineering" />
+  <meta
+    property="og:description"
+    content="Building RAG pipelines, semantic ATS engines, neural networks, and scalable full-stack web platforms."
+  />
+  <meta property="og:type" content="website" />
+
+  <!-- Google Fonts: Inter (400, 600, 700) & JetBrains Mono (400, 500) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=JetBrains+Mono:wght@400;500&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="styles.css" />
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- Sticky Minimal Navbar -->
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a href="#hero" class="brand-logo" aria-label="Haris Mujahid Home">
+        <span class="mono">HM</span><span class="accent-dot">.dev</span>
+      </a>
+
+      <button
+        class="nav-toggle"
+        type="button"
+        aria-expanded="false"
+        aria-controls="primary-nav"
+        aria-label="Toggle navigation menu"
+      >
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+          <line x1="3" y1="6" x2="21" y2="6" />
+          <line x1="3" y1="12" x2="21" y2="12" />
+          <line x1="3" y1="18" x2="21" y2="18" />
+        </svg>
+      </button>
+
+      <nav id="primary-nav" class="primary-nav" aria-label="Primary Navigation">
+        <ul class="nav-links">
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#experience">Research &amp; Experience</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+        <a
+          href="assets/Haris_Mujahid_Resume.pdf"
+          class="btn btn-primary btn-sm"
+          download="Haris_Mujahid_Resume.pdf"
+        >
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+            <polyline points="7 10 12 15 17 10" />
+            <line x1="12" y1="15" x2="12" y2="3" />
+          </svg>
+          Download Resume
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Hero Section -->
+    <section id="hero" class="hero-section">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="status-badge">
+            <span class="pulse-dot" aria-hidden="true"></span>
+            <span>Open to Associate Junior Developer Roles &amp; Fall 2027 MS Research</span>
+          </div>
+
+          <h1 class="hero-title">
+            Haris Mujahid
+            <span class="hero-subtitle">Associate Junior Developer | Applied AI &amp; Backend Engineering</span>
+          </h1>
+
+          <p class="hero-bio">
+            Final-year Computer Science undergraduate (7th Semester, Expected May 2027) at
+            <strong>The University of Lahore</strong>. I bridge full-stack backend engineering
+            (<span class="mono">PHP</span>, <span class="mono">PostgreSQL</span>, <span class="mono">MySQL</span>, <span class="mono">C++</span>)
+            with applied AI/ML systems—building RAG chatbots, semantic ATS engines, and neural classification pipelines.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-primary">
+              Explore Projects
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="5" y1="12" x2="19" y2="12" />
+                <polyline points="12 5 19 12 12 19" />
+              </svg>
+            </a>
+            <a
+              href="https://github.com/harismujahid-developer"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-secondary"
+            >
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z" />
+              </svg>
+              GitHub Profile
+            </a>
+          </div>
+
+          <ul class="hero-badges" aria-label="Core Technologies">
+            <li>Python &amp; RAG</li>
+            <li>FAISS &amp; LangChain</li>
+            <li>PostgreSQL &amp; MySQL</li>
+            <li>PHP &amp; REST APIs</li>
+            <li>TensorFlow &amp; C++</li>
+          </ul>
+        </div>
+
+        <!-- Bento Profile Summary Card -->
+        <aside class="bento-card hero-meta-card" aria-label="Candidate Snapshot">
+          <div class="meta-header">
+            <span class="mono meta-label">// CANDIDATE_SPEC</span>
+            <span class="badge-sky">BSCS '27</span>
+          </div>
+          <dl class="meta-list">
+            <div class="meta-row">
+              <dt>University</dt>
+              <dd>The University of Lahore (Defence Rd)</dd>
+            </div>
+            <div class="meta-row">
+              <dt>Standing</dt>
+              <dd>7th Semester &middot; Graduating Apr/May 2027</dd>
+            </div>
+            <div class="meta-row">
+              <dt>Focus</dt>
+              <dd>Applied AI/ML &amp; Backend Systems</dd>
+            </div>
+            <div class="meta-row">
+              <dt>Target</dt>
+              <dd>Junior Dev Roles &amp; Fall 2027 MS Abroad</dd>
+            </div>
+            <div class="meta-row">
+              <dt>Location</dt>
+              <dd>Lahore, Pakistan (UTC+5)</dd>
+            </div>
+          </dl>
+          <div class="meta-footer">
+            <a href="https://github.com/haris-mujahid-1830" target="_blank" rel="noopener noreferrer" class="mono text-link">
+              Academic GitHub (@haris-mujahid-1830) &rarr;
+            </a>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Featured Projects Section -->
+    <section id="projects" class="section reveal">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-kicker mono">01 / FEATURED WORK</span>
+            <h2 class="section-title">Selected Engineering Projects</h2>
+          </div>
+
+          <div class="filter-tabs" role="tablist" aria-label="Filter projects by category">
+            <button type="button" class="filter-btn active" role="tab" aria-selected="true" data-filter="all">
+              All (5)
+            </button>
+            <button type="button" class="filter-btn" role="tab" aria-selected="false" data-filter="ai">
+              Applied AI / ML
+            </button>
+            <button type="button" class="filter-btn" role="tab" aria-selected="false" data-filter="web">
+              Full-Stack Web
+            </button>
+          </div>
+        </div>
+
+        <div class="bento-projects-grid" id="projects-grid">
+          <!-- Project 1: Travel Buddy (Featured Wide Card) -->
+          <article class="bento-card project-card project-featured" data-category="ai web">
+            <div class="project-media">
+              <img
+                src="assets/projects/travel-buddy.webp"
+                alt="Travel Buddy AI itinerary and Pakistani tour marketplace interface"
+                width="800"
+                height="450"
+                loading="lazy"
+              />
+              <span class="project-type-badge">Final Year Project</span>
+            </div>
+            <div class="project-body">
+              <div class="project-top">
+                <h3 class="project-title">Travel Buddy</h3>
+                <span class="mono project-year">2026</span>
+              </div>
+              <p class="project-impact">
+                <strong>Problem &rarr; Solution:</strong> Unified fragmented domestic Pakistan tourism discovery into a
+                verified tour-company marketplace backed by PostgreSQL, a RAG travel assistant chatbot, and a TF-IDF
+                personalized destination recommender engine.
+              </p>
+              <ul class="tech-pills">
+                <li>PostgreSQL</li>
+                <li>RAG Chatbot</li>
+                <li>TF-IDF</li>
+                <li>Python</li>
+                <li>REST APIs</li>
+              </ul>
+              <div class="project-actions">
+                <button type="button" class="btn btn-outline btn-sm open-modal-btn" data-project="travel-buddy">
+                  View Architecture
+                </button>
+                <a
+                  href="https://github.com/harismujahid-developer"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="text-link mono"
+                >
+                  GitHub &nearr;
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 2: Hybrid ATS Resume Screener -->
+          <article class="bento-card project-card" data-category="ai">
+            <div class="project-media">
+              <img
+                src="assets/projects/ats-resume-matcher.webp"
+                alt="ATS-Resume-Matcher semantic vector search and Gemini LLM evaluation dashboard"
+                width="800"
+                height="450"
+                loading="lazy"
+              />
+              <span class="project-type-badge">Applied AI / NLP</span>
+            </div>
+            <div class="project-body">
+              <div class="project-top">
+                <h3 class="project-title">Hybrid ATS Resume Screener</h3>
+                <span class="mono project-year">2026</span>
+              </div>
+              <p class="project-impact">
+                <strong>Problem &rarr; Solution:</strong> Replaced brittle keyword-only resume filters with hybrid
+                <span class="mono">all-MiniLM-L6-v2</span> / FAISS semantic vector search, TF-IDF scoring, and Google
+                Gemini LLM evaluation fortified by prompt-injection auditing.
+              </p>
+              <ul class="tech-pills">
+                <li>Python</li>
+                <li>Streamlit</li>
+                <li>FAISS</li>
+                <li>MiniLM-L6-v2</li>
+                <li>Gemini LLM</li>
+              </ul>
+              <div class="project-actions">
+                <button type="button" class="btn btn-outline btn-sm open-modal-btn" data-project="ats-matcher">
+                  View Architecture
+                </button>
+                <a
+                  href="https://github.com/haris-mujahid-1830/ATS-Resume-Matcher"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="text-link mono"
+                >
+                  Source Repo &nearr;
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 3: Thyroid Disease Classification -->
+          <article class="bento-card project-card" data-category="ai">
+            <div class="project-media">
+              <img
+                src="assets/projects/thyroid-ann.webp"
+                alt="Thyroid Disease Classification Artificial Neural Network training and evaluation metrics"
+                width="800"
+                height="450"
+                loading="lazy"
+              />
+              <span class="project-type-badge">Deep Learning</span>
+            </div>
+            <div class="project-body">
+              <div class="project-top">
+                <h3 class="project-title">Thyroid Disease Classification (ANN)</h3>
+                <span class="mono project-year">2026</span>
+              </div>
+              <p class="project-impact">
+                <strong>Problem &rarr; Solution:</strong> Built a multi-feature clinical classification pipeline using an
+                Artificial Neural Network with Scikit-Learn preprocessing, class balancing, and confusion-matrix
+                validation to flag thyroid abnormalities early.
+              </p>
+              <ul class="tech-pills">
+                <li>TensorFlow</li>
+                <li>Keras</li>
+                <li>Scikit-Learn</li>
+                <li>Pandas</li>
+                <li>NumPy</li>
+              </ul>
+              <div class="project-actions">
+                <button type="button" class="btn btn-outline btn-sm open-modal-btn" data-project="thyroid-ann">
+                  View Architecture
+                </button>
+                <a
+                  href="https://github.com/haris-mujahid-1830"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="text-link mono"
+                >
+                  GitHub &nearr;
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 4: Markhor Wears -->
+          <article class="bento-card project-card" data-category="web">
+            <div class="project-media">
+              <img
+                src="assets/projects/markhor-wears.webp"
+                alt="Markhor Wears eco-conscious apparel storefront and admin inventory portal"
+                width="800"
+                height="450"
+                loading="lazy"
+              />
+              <span class="project-type-badge">Full-Stack E-Commerce</span>
+            </div>
+            <div class="project-body">
+              <div class="project-top">
+                <h3 class="project-title">Markhor Wears</h3>
+                <span class="mono project-year">2025</span>
+              </div>
+              <p class="project-impact">
+                <strong>Problem &rarr; Solution:</strong> Engineered a custom storefront and relational inventory portal
+                for an eco-conscious apparel startup concept featuring plant-seed tin packaging, SKU tracking, and
+                order lifecycle workflows.
+              </p>
+              <ul class="tech-pills">
+                <li>PHP</li>
+                <li>MySQL</li>
+                <li>HTML5 / CSS3</li>
+                <li>Bootstrap</li>
+                <li>JavaScript</li>
+              </ul>
+              <div class="project-actions">
+                <button type="button" class="btn btn-outline btn-sm open-modal-btn" data-project="markhor-wears">
+                  View Architecture
+                </button>
+                <a
+                  href="https://github.com/harismujahid-developer"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="text-link mono"
+                >
+                  GitHub &nearr;
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 5: Derma Glow -->
+          <article class="bento-card project-card" data-category="web">
+            <div class="project-media">
+              <img
+                src="assets/projects/derma-glow.webp"
+                alt="Derma Glow full-stack skincare e-commerce platform and admin dashboard"
+                width="800"
+                height="450"
+                loading="lazy"
+              />
+              <span class="project-type-badge">Full-Stack Web</span>
+            </div>
+            <div class="project-body">
+              <div class="project-top">
+                <h3 class="project-title">Derma Glow</h3>
+                <span class="mono project-year">2025</span>
+              </div>
+              <p class="project-impact">
+                <strong>Problem &rarr; Solution:</strong> Delivered a complete PHP &amp; MySQL skincare storefront with
+                dynamic catalog filtering, cart and checkout persistence, and a role-protected administrative dashboard
+                for inventory and order fulfillment.
+              </p>
+              <ul class="tech-pills">
+                <li>PHP</li>
+                <li>MySQL</li>
+                <li>Bootstrap</li>
+                <li>REST Logic</li>
+                <li>SQL</li>
+              </ul>
+              <div class="project-actions">
+                <button type="button" class="btn btn-outline btn-sm open-modal-btn" data-project="derma-glow">
+                  View Architecture
+                </button>
+                <a
+                  href="https://github.com/harismujahid-developer"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="text-link mono"
+                >
+                  GitHub &nearr;
+                </a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Categorized Technical Stack -->
+    <section id="skills" class="section reveal">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-kicker mono">02 / TECHNICAL MATRIX</span>
+            <h2 class="section-title">Engineering Stack</h2>
+          </div>
+        </div>
+
+        <div class="skills-bento-grid">
+          <div class="bento-card skill-group">
+            <div class="skill-group-header">
+              <span class="badge-sky mono">AI / ML</span>
+              <h3>AI, Machine Learning &amp; Data</h3>
+            </div>
+            <ul class="skill-list">
+              <li>Python</li>
+              <li>LangChain</li>
+              <li>FAISS</li>
+              <li>TensorFlow</li>
+              <li>Keras</li>
+              <li>PyTorch</li>
+              <li>Scikit-Learn</li>
+              <li>Roboflow (Object Detection)</li>
+              <li>Pandas</li>
+              <li>NumPy</li>
+              <li>Matplotlib</li>
+            </ul>
+          </div>
+
+          <div class="bento-card skill-group">
+            <div class="skill-group-header">
+              <span class="badge-sky mono">BACKEND</span>
+              <h3>Backend &amp; Databases</h3>
+            </div>
+            <ul class="skill-list">
+              <li>PHP</li>
+              <li>PostgreSQL</li>
+              <li>MySQL</li>
+              <li>SQL</li>
+              <li>C</li>
+              <li>C++</li>
+              <li>RESTful APIs</li>
+            </ul>
+          </div>
+
+          <div class="bento-card skill-group">
+            <div class="skill-group-header">
+              <span class="badge-sky mono">FRONTEND &amp; OPS</span>
+              <h3>Frontend &amp; DevOps Tools</h3>
+            </div>
+            <ul class="skill-list">
+              <li>HTML5</li>
+              <li>CSS3</li>
+              <li>JavaScript (ES6+)</li>
+              <li>Bootstrap 5</li>
+              <li>Streamlit</li>
+              <li>Git / GitHub</li>
+              <li>Linux (Ubuntu)</li>
+              <li>Google Colab</li>
+              <li>VS Code</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Research, Training & Leadership -->
+    <section id="experience" class="section reveal">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-kicker mono">03 / CREDENTIALS</span>
+            <h2 class="section-title">Research, Training &amp; Systems Work</h2>
+          </div>
+        </div>
+
+        <div class="timeline-grid">
+          <article class="bento-card timeline-card">
+            <div class="timeline-meta">
+              <span class="badge-teal mono">RESEARCH PAPER</span>
+              <span class="mono timeline-date">2026</span>
+            </div>
+            <h3>Empirical Research Paper — The University of Lahore</h3>
+            <p>
+              Co-authored and presented <em>&ldquo;Impact of AI Chatbot Over-Reliance on Critical Thinking Skills Among
+              Computer Science Students&rdquo;</em>, analyzing cognitive dependency patterns and empirical survey data.
+            </p>
+          </article>
+
+          <article class="bento-card timeline-card">
+            <div class="timeline-meta">
+              <span class="badge-sky mono">TRAINING</span>
+              <span class="mono timeline-date">2026</span>
+            </div>
+            <h3>AI Training Program — NOCDOT (Lahore)</h3>
+            <p>
+              Completed a 3-month intensive weekend Artificial Intelligence program covering supervised learning,
+              neural network architectures, and applied NLP workflows.
+            </p>
+          </article>
+
+          <article class="bento-card timeline-card">
+            <div class="timeline-meta">
+              <span class="badge-sky mono">APPLIED ML</span>
+              <span class="mono timeline-date">2026</span>
+            </div>
+            <h3>Applied AI/ML Project Work — CodeAlpha</h3>
+            <p>
+              Built, tuned, and evaluated end-to-end machine learning models with structured feature engineering,
+              cross-validation, and performance reporting.
+            </p>
+          </article>
+
+          <article class="bento-card timeline-card">
+            <div class="timeline-meta">
+              <span class="badge-teal mono">SYSTEMS / OS</span>
+              <span class="mono timeline-date">2026</span>
+            </div>
+            <h3>C++ Linux Task Manager Clone — Ubuntu</h3>
+            <p>
+              Engineered a low-level Operating Systems monitor on Ubuntu reading <span class="mono">/proc</span>
+              process tables in C++ to track CPU, memory, and process states in real time.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section reveal">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-kicker mono">04 / GET IN TOUCH</span>
+            <h2 class="section-title">Let&rsquo;s Build or Research Together</h2>
+          </div>
+        </div>
+
+        <div class="contact-bento-grid">
+          <div class="bento-card contact-info-card">
+            <h3>Direct Channels</h3>
+            <p class="muted-text">
+              Available for Associate Junior Developer roles, Backend / AI-ML engineering teams, and Fall 2027
+              Master&rsquo;s research collaborations.
+            </p>
+
+            <div class="email-copy-box">
+              <span class="mono" id="email-text">harismujahid786@gmail.com</span>
+              <button type="button" class="btn btn-outline btn-sm" id="copy-email-btn" aria-label="Copy email address">
+                Copy Email
+              </button>
+            </div>
+
+            <div class="social-links">
+              <a
+                href="https://github.com/harismujahid-developer"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="social-link-item"
+              >
+                <span>GitHub (Engineering Portfolio)</span>
+                <span class="mono">@harismujahid-developer &nearr;</span>
+              </a>
+              <a
+                href="https://github.com/haris-mujahid-1830"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="social-link-item"
+              >
+                <span>GitHub (Academic &amp; AI Research)</span>
+                <span class="mono">@haris-mujahid-1830 &nearr;</span>
+              </a>
+              <a
+                href="https://www.linkedin.com/in/harismujahid1830"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="social-link-item"
+              >
+                <span>LinkedIn Profile</span>
+                <span class="mono">@harismujahid1830 &nearr;</span>
+              </a>
+            </div>
+          </div>
+
+          <form
+            id="contact-form"
+            class="bento-card contact-form"
+            action="https://api.web3forms.com/submit"
+            method="POST"
+            novalidate
+          >
+            <input type="hidden" name="access_key" value="51d2758c-26e8-4cfc-be14-d6dc2bced401" />
+            <input type="hidden" name="subject" value="New Portfolio Inquiry — Haris Mujahid" />
+            <input type="checkbox" name="botcheck" class="hidden-honeypot" tabindex="-1" autocomplete="off" />
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="contact-name">Name</label>
+                <input
+                  type="text"
+                  id="contact-name"
+                  name="name"
+                  placeholder="Recruiter or Hiring Manager"
+                  required
+                  autocomplete="name"
+                />
+              </div>
+              <div class="form-group">
+                <label for="contact-email">Email</label>
+                <input
+                  type="email"
+                  id="contact-email"
+                  name="email"
+                  placeholder="you@company.com"
+                  required
+                  autocomplete="email"
+                />
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="contact-message">Message</label>
+              <textarea
+                id="contact-message"
+                name="message"
+                rows="4"
+                placeholder="Role details, project scope, or MS research inquiry..."
+                required
+              ></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary" id="submit-btn">
+              Send Message
+            </button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="muted-text">
+        &copy; <span id="current-year">2026</span> Haris Mujahid &middot; Built with semantic HTML5, CSS3 &amp; Vanilla JS.
+      </p>
+      <p class="mono contrast-note">
+        WCAG AA Contrast Verified &middot; Edge Hosted on Cloudflare
+      </p>
+    </div>
+  </footer>
+
+  <!-- Interactive Architecture Modal -->
+  <dialog id="project-modal" class="arch-modal" aria-labelledby="modal-title">
+    <div class="modal-shell">
+      <div class="modal-header">
+        <div>
+          <span class="mono badge-sky" id="modal-category">SYSTEM ARCHITECTURE</span>
+          <h3 id="modal-title" class="modal-title">Project Architecture</h3>
+        </div>
+        <button type="button" class="modal-close" id="modal-close-btn" aria-label="Close architecture modal">
+          &times;
+        </button>
+      </div>
+
+      <div class="modal-body">
+        <p id="modal-summary" class="modal-summary"></p>
+
+        <div class="modal-section">
+          <h4 class="mono modal-subheading">Data Flow &amp; Pipeline</h4>
+          <ol id="modal-pipeline" class="modal-pipeline"></ol>
+        </div>
+
+        <div class="modal-section">
+          <h4 class="mono modal-subheading">Engineering Highlights</h4>
+          <ul id="modal-highlights" class="modal-highlights"></ul>
+        </div>
+      </div>
+
+      <div class="modal-footer">
+        <a id="modal-github-link" href="#" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">
+          Open Repository &nearr;
+        </a>
+        <button type="button" class="btn btn-secondary btn-sm" id="modal-done-btn">Close</button>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- Toast Notification Region -->
+  <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+</body>
+</html>
